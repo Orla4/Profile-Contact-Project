@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="contact.js"></script>
+</head>
+<body>
+
+     <nav class="navbar">
+    <a href="index.html">Home</a>
+    <a href="about.html">About Me</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+
+  <main>
+    <form id="contactForm" class="contact-form" novalidate>
+      <h2>Contact Me</h2>
+
+      <label for="name">Full Name</label>
+      <input type="text" id="name" data-testid="test-contact-name" required />
+
+      <label for="email">Email</label>
+      <input type="email" id="email" data-testid="test-contact-email" required />
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" data-testid="test-contact-subject" required />
+
+      <label for="message">Message</label>
+      <textarea id="message" data-testid="test-contact-message" required></textarea>
+
+      <button type="submit" data-testid="test-contact-submit">Send Message</button>
+
+      <p id="error" data-testid="test-contact-error-email" class="error-message"></p>
+      <p id="success" data-testid="test-contact-success" class="success-message"></p>
+    </form>
+  </main>
+    
+</body>
+</html>
